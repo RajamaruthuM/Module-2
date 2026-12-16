@@ -47,4 +47,4 @@ for i in range(1, rows+1):
 <img width="621" height="397" alt="image" src="https://github.com/user-attachments/assets/12081c21-c6b3-4e9b-a47b-0d89c8b3ac9c" />
 
 ## Result
-Thus, the Python program that defines a lambda function which takes two arguments a , b and c, and returns their sum is successfully completed.
+Thus, the Python program that generates **Pascal's Triangle** using numbers is successfully completed.
