@@ -27,9 +27,24 @@ To write a Python program that generates **Pascal's Triangle** using numbers. Th
 ---
 
 ## 🧪 Program
-Add Code Here
+```
+rows = int(input())
+c = 1
 
-## Sample Output
+for i in range(1, rows+1):
+    for j in range(1, rows-i+1):
+        print(" ",end="")
+    for z in range(0, i):
+        if z==0 or i==0:
+            c = 1
+        else:
+            c = c * (i - z)//z
+        print(c, end = " ")
+    print()
+```
+##  Output
+
+<img width="621" height="397" alt="image" src="https://github.com/user-attachments/assets/12081c21-c6b3-4e9b-a47b-0d89c8b3ac9c" />
 
 ## Result
-
+Thus, the Python program that defines a lambda function which takes two arguments a , b and c, and returns their sum is successfully completed.
